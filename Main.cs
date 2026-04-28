@@ -14,6 +14,9 @@ namespace OOP
                 case "5":
                     Lab5.Run();
                     break;
+                case "6":
+                    Lab6.Run();
+                    break;
                 default:
                     Console.WriteLine("Invalid number");
                     break;
