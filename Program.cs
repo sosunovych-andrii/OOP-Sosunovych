@@ -2,7 +2,7 @@ using System;
 
 namespace OOP
 {
-    class Labs
+    class Program
     {
         static void Main(string[] args)
         {
@@ -17,8 +17,14 @@ namespace OOP
                 case "6":
                     Lab6.Run();
                     break;
+                case "7":
+                    Lab7.Run();
+                    break;
+                case "8":
+                    Lab8.Run();
+                    break;
                 default:
-                    Console.WriteLine("Invalid number");
+                    Console.WriteLine("Invalid input");
                     break;
             }        
         }

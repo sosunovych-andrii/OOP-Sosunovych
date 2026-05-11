@@ -47,7 +47,7 @@ namespace OOP
         {
             Console.WriteLine("\nЗавдання 1.2 (вар. 6): Чи паралельні два вектори");
             double[] x = { 1.0, 2.0, 3.0 };
-            double[] y = { 2.0, 4.0, 6.0 };   // y = 2 * x → паралельні
+            double[] y = { 2.0, 4.0, 6.0 };
 
             Console.Write("Вектор x: ");
             PrintArray(x);
